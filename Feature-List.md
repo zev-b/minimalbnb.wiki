@@ -10,5 +10,5 @@
 - Users can view spots
 
 ## 3. Leave Reviews
-- Logged in users will be able to leave reviews
+- Logged in users will be able to leave reviews with a star-rating
 - Users can view other users reviews
