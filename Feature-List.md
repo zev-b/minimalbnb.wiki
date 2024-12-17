@@ -1,0 +1,13 @@
+## 1. Sign Up, Log In, and Demo Login
+- Users can sign up, log in, and log out
+- Users can log in as a demo user to demo the site.
+- Users must be logged in to comment, upload images, and create a showroom
+
+## 2. Create a Spot
+- Logged in users will be able to create a spot
+- Logged in users can delete or update spots they've created
+- Users can view spots
+
+## 3. Leave Reviews
+- Logged in users will be able to leave reviews
+- Users can view other users reviews
