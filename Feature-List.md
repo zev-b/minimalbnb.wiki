@@ -5,6 +5,7 @@
 
 ## 2. Create a Spot
 - Logged in users will be able to create a spot
+- Logged-n users can upload images for the spot and set 1 as its preview-image
 - Logged in users can delete or update spots they've created
 - Users can view spots
 
